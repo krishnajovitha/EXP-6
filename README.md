@@ -2,7 +2,7 @@
 
 | **Name:** | KRISHNA JOVITHA B | **Reg. No.:** | 26017444 |
 |---|---|---|---|
-| **Date:** | 05-11-2026 | **Batch / Section:** |260DJ121 |
+| **Date:** | 05-12-2026 | **Batch / Section:** |260DJ121 |
 
 ---
 
